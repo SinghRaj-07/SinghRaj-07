@@ -77,53 +77,7 @@
 
 ---
 
-
-<!-- ====================================================== -->
-<!--                  CONTRIBUTION GRAPH                    -->
-<!-- ====================================================== -->
-
-## 🔥 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=singhraj-07&bg_color=0D1117&color=58A6FF&line=00D4AA&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true&custom_title=Raj's%20Contribution%20Activity" width="100%" alt="Contribution Activity Graph"/>
-
-</div>
-
 <br/>
-
-
-<!-- ====================================================== -->
-<!--                   FEATURED PROJECTS                    -->
-<!-- ====================================================== -->
-
-## ⭐ Featured Repositories
-
-<div align="center">
-
-<a href="https://github.com/singhraj-07/Bridgelabz-training-1Y">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=singhraj-07&repo=Bridgelabz-training-1Y&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/singhraj-07/Bridgelabz-training-2Y">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=singhraj-07&repo=Bridgelabz-training-2Y&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/singhraj-07/LeetCode-Solutions">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=singhraj-07&repo=LeetCode-Solutions&theme=tokyonight&hide_border=true"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/singhraj-07?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
 
 ---
 
